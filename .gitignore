@@ -1,0 +1,17 @@
+# Environment & rahasia
+.env
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database vektor lokal & log runtime
+data/chroma_db/
+logs/*.csv

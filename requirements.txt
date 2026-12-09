@@ -1,0 +1,18 @@
+# Antarmuka Web
+streamlit>=1.35.0
+
+# Vector Database Lokal
+chromadb>=0.5.0
+
+# SDK Resmi Google Gemini API (LLM & Embedding)
+google-genai>=1.0.0
+
+# Manajemen Environment (.env)
+python-dotenv>=1.0.1
+
+# Ekstraksi Dokumen (PDF & DOCX)
+pypdf>=4.2.0
+python-docx>=1.1.2
+
+# Pengolahan Data & Log CSV
+pandas>=2.2.0

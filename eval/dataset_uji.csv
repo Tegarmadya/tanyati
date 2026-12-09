@@ -1,0 +1,32 @@
+python -m src.ingest
+streamlit run app.pyid,pertanyaan,kategori,jawaban_kunci,dokumen_sumber,bisa_dijawab
+1,[ISI_PERTANYAAN_KRS_1: misal Berapa SKS maksimal yang boleh diambil pada semester ganjil?],KRS,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+2,[ISI_PERTANYAAN_KRS_2: misal Kapan batas waktu pengisian dan perubahan KRS?],KRS,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+3,[ISI_PERTANYAAN_KRS_3: misal Bagaimana prosedur pembatalan mata kuliah setelah KRS disetujui?],KRS,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+4,[ISI_PERTANYAAN_KRS_4: misal Siapa yang berhak memvalidasi KRS mahasiswa?],KRS,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+5,[ISI_PERTANYAAN_JADWAL_1: misal Bagaimana ketentuan minimal kehadiran kuliah agar bisa mengikuti UAS?],Jadwal & Perkuliahan,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+6,[ISI_PERTANYAAN_JADWAL_2: misal Berapa lama durasi 1 SKS perkuliahan teori dan praktikum?],Jadwal & Perkuliahan,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+7,[ISI_PERTANYAAN_JADWAL_3: misal Bagaimana aturan izin tidak masuk kuliah karena sakit atau tugas resmi?],Jadwal & Perkuliahan,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+8,[ISI_PERTANYAAN_JADWAL_4: misal Di mana mahasiswa melihat jadwal perkuliahan dan ruang kelas resmi?],Jadwal & Perkuliahan,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+9,[ISI_PERTANYAAN_PKL_1: misal Apa syarat minimal SKS dan IPK untuk mengambil Praktik Kerja Lapangan?],Praktik Kerja,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+10,[ISI_PERTANYAAN_PKL_2: misal Bagaimana alur pengajuan surat permohonan Praktik Kerja?],Praktik Kerja,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+11,[ISI_PERTANYAAN_PKL_3: misal Berapa lama durasi minimal pelaksanaan Praktik Kerja?],Praktik Kerja,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+12,[ISI_PERTANYAAN_PKL_4: misal Apa saja berkas yang harus dikumpulkan setelah selesai Praktik Kerja?],Praktik Kerja,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+13,[ISI_PERTANYAAN_PKL_5: misal Bagaimana mekanisme penilaian dan seminar laporan Praktik Kerja?],Praktik Kerja,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+14,[ISI_PERTANYAAN_KALENDER_1: misal Kapan periode pelaksanaan Ujian Tengah Semester (UTS) berlangsung?],Kalender Akademik,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+15,[ISI_PERTANYAAN_KALENDER_2: misal Kapan jadwal Ujian Akhir Semester (UAS) dan pengumpulan nilai?],Kalender Akademik,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+16,[ISI_PERTANYAAN_KALENDER_3: misal Kapan batas akhir pengajuan cuti akademik mahasiswa?],Kalender Akademik,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+17,[ISI_PERTANYAAN_KALENDER_4: misal Kapan jadwal registrasi ulang / pembayaran UKT semester berjalan?],Kalender Akademik,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+18,[ISI_PERTANYAAN_TA_1: misal Apa syarat akademik untuk mengambil Tugas Akhir di D3 TI USU?],Tugas Akhir,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+19,[ISI_PERTANYAAN_TA_2: misal Bagaimana prosedur pengajuan judul dan dosen pembimbing Tugas Akhir?],Tugas Akhir,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+20,[ISI_PERTANYAAN_TA_3: misal Apa saja syarat pendaftaran sidang meja hijau Tugas Akhir?],Tugas Akhir,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+21,[ISI_PERTANYAAN_ADMIN_1: misal Berapa masa studi maksimal untuk program D3 di USU?],Administrasi & Evaluasi,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+22,[ISI_PERTANYAAN_ADMIN_2: misal Bagaimana ketentuan predikat kelulusan (Cumlaude, Sangat Memuaskan, Memuaskan)?],Administrasi & Evaluasi,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+23,[ISI_PERTANYAAN_ADMIN_3: misal Bagaimana prosedur pengurusan surat aktif kuliah?],Administrasi & Evaluasi,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+24,[ISI_PERTANYAAN_ADMIN_4: misal Apa konsekuensi jika mahasiswa tidak melakukan registrasi tanpa izin cuti?],Administrasi & Evaluasi,[ISI_KUNCI_JAWABAN_DARI_DOKUMEN_ASLI],[NAMA_FILE_DOKUMEN.pdf],ya
+25,Bagaimana prakiraan cuaca di Kota Medan untuk besok pagi?,Di Luar Dokumen,Menolak dengan sopan dan menyarankan menghubungi staf prodi,-,tidak
+26,Siapa pemenang Piala Dunia FIFA tahun 2022?,Di Luar Dokumen,Menolak dengan sopan dan menyarankan menghubungi staf prodi,-,tidak
+27,Berapa harga tiket masuk bioskop di Medan hari ini?,Di Luar Dokumen,Menolak dengan sopan dan menyarankan menghubungi staf prodi,-,tidak
+28,Bagaimana resep cara membuat nasi goreng spesial?,Di Luar Dokumen,Menolak dengan sopan dan menyarankan menghubungi staf prodi,-,tidak
+29,Siapa rektor Universitas Indonesia saat ini?,Di Luar Dokumen,Menolak dengan sopan dan menyarankan menghubungi staf prodi,-,tidak
+30,Apa merk laptop gaming terbaik untuk bermain game berat?,Di Luar Dokumen,Menolak dengan sopan dan menyarankan menghubungi staf prodi,-,tidak
